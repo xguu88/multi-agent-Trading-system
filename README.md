@@ -1,4 +1,4 @@
-# Multi-Agent Ecommerce System
+# Multi-Agent Trading System
 
 ## 1. 项目简介
 
