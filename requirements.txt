@@ -1,0 +1,22 @@
+# Core API, workflow and tool adapters. Versions checked in Python 3.12.
+fastapi==0.141.1
+uvicorn==0.52.2
+pydantic==2.13.4
+pydantic-settings==2.15.0
+httpx==0.28.1
+anyio==4.14.2
+langgraph==1.2.11
+langchain-core==1.5.4
+langchain-openai==1.4.3
+openai==2.54.0
+redis==8.1.0
+SQLAlchemy==2.0.52
+aiosqlite==0.22.1
+mcp==2.1.0
+numpy==2.5.2
+python-dotenv==1.2.2
+tenacity==9.1.4
+structlog==26.1.0
+prometheus-client==0.26.0
+
+# Optional semantic retrieval and test dependencies are in ENVIRONMENT.md.

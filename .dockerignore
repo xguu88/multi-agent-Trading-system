@@ -1,0 +1,13 @@
+.git
+.env
+.env.*
+.venv
+__pycache__
+.pytest_cache
+.test_runs
+evaluation_reports
+evaluation/reports
+data/product_vectors
+*.db
+*.sqlite*
+*.log

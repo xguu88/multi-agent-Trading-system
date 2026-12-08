@@ -1,0 +1,742 @@
+[
+  {
+    "id": "phone001",
+    "name": "小米手机测试样本01",
+    "category": "手机",
+    "brand": "小米",
+    "price": 1999,
+    "features": [
+      "拍照",
+      "旅行",
+      "长焦"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "phone002",
+    "name": "华为手机测试样本02",
+    "category": "手机",
+    "brand": "华为",
+    "price": 2499,
+    "features": [
+      "拍照",
+      "旅行"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "phone003",
+    "name": "Apple手机测试样本03",
+    "category": "手机",
+    "brand": "Apple",
+    "price": 2999,
+    "features": [
+      "性能",
+      "续航"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "phone004",
+    "name": "OPPO手机测试样本04",
+    "category": "手机",
+    "brand": "OPPO",
+    "price": 3499,
+    "features": [
+      "拍照",
+      "旅行"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "phone005",
+    "name": "vivo手机测试样本05",
+    "category": "手机",
+    "brand": "vivo",
+    "price": 3999,
+    "features": [
+      "拍照",
+      "旅行",
+      "长焦"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "phone006",
+    "name": "三星手机测试样本06",
+    "category": "手机",
+    "brand": "三星",
+    "price": 4499,
+    "features": [
+      "性能",
+      "续航"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "phone007",
+    "name": "小米手机测试样本07",
+    "category": "手机",
+    "brand": "小米",
+    "price": 4999,
+    "features": [
+      "拍照",
+      "旅行",
+      "长焦"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "phone008",
+    "name": "华为手机测试样本08",
+    "category": "手机",
+    "brand": "华为",
+    "price": 5499,
+    "features": [
+      "拍照",
+      "旅行"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "phone009",
+    "name": "Apple手机测试样本09",
+    "category": "手机",
+    "brand": "Apple",
+    "price": 5999,
+    "features": [
+      "性能",
+      "续航"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "phone010",
+    "name": "OPPO手机测试样本10",
+    "category": "手机",
+    "brand": "OPPO",
+    "price": 6499,
+    "features": [
+      "拍照",
+      "旅行"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "phone011",
+    "name": "vivo手机测试样本11",
+    "category": "手机",
+    "brand": "vivo",
+    "price": 6999,
+    "features": [
+      "拍照",
+      "旅行",
+      "长焦"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "phone012",
+    "name": "三星手机测试样本12",
+    "category": "手机",
+    "brand": "三星",
+    "price": 7499,
+    "features": [
+      "性能",
+      "续航"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "laptop001",
+    "name": "Dell笔记本测试样本01",
+    "category": "笔记本",
+    "brand": "Dell",
+    "price": 3999,
+    "features": [
+      "学习",
+      "性能"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "laptop002",
+    "name": "机械革命笔记本测试样本02",
+    "category": "笔记本",
+    "brand": "机械革命",
+    "price": 4499,
+    "features": [
+      "学习",
+      "学生",
+      "轻薄",
+      "便携"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "laptop003",
+    "name": "Apple笔记本测试样本03",
+    "category": "笔记本",
+    "brand": "Apple",
+    "price": 4999,
+    "features": [
+      "学习",
+      "学生",
+      "轻薄",
+      "便携"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "laptop004",
+    "name": "华为笔记本测试样本04",
+    "category": "笔记本",
+    "brand": "华为",
+    "price": 5499,
+    "features": [
+      "学习",
+      "性能"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "laptop005",
+    "name": "小米笔记本测试样本05",
+    "category": "笔记本",
+    "brand": "小米",
+    "price": 5999,
+    "features": [
+      "学习",
+      "学生",
+      "轻薄",
+      "便携"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "laptop006",
+    "name": "Dell笔记本测试样本06",
+    "category": "笔记本",
+    "brand": "Dell",
+    "price": 6499,
+    "features": [
+      "学习",
+      "学生",
+      "轻薄",
+      "便携"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "laptop007",
+    "name": "Dell笔记本测试样本07",
+    "category": "笔记本",
+    "brand": "Dell",
+    "price": 6999,
+    "features": [
+      "学习",
+      "性能"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "laptop008",
+    "name": "机械革命笔记本测试样本08",
+    "category": "笔记本",
+    "brand": "机械革命",
+    "price": 7499,
+    "features": [
+      "学习",
+      "学生",
+      "轻薄",
+      "便携"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "laptop009",
+    "name": "Apple笔记本测试样本09",
+    "category": "笔记本",
+    "brand": "Apple",
+    "price": 7999,
+    "features": [
+      "学习",
+      "学生",
+      "轻薄",
+      "便携"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "laptop010",
+    "name": "华为笔记本测试样本10",
+    "category": "笔记本",
+    "brand": "华为",
+    "price": 8499,
+    "features": [
+      "学习",
+      "性能"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "laptop011",
+    "name": "小米笔记本测试样本11",
+    "category": "笔记本",
+    "brand": "小米",
+    "price": 8999,
+    "features": [
+      "学习",
+      "学生",
+      "轻薄",
+      "便携"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "laptop012",
+    "name": "Dell笔记本测试样本12",
+    "category": "笔记本",
+    "brand": "Dell",
+    "price": 9499,
+    "features": [
+      "学习",
+      "学生",
+      "轻薄",
+      "便携"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "audio001",
+    "name": "Sony耳机测试样本01",
+    "category": "耳机",
+    "brand": "Sony",
+    "price": 199,
+    "features": [
+      "降噪",
+      "旅行"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "audio002",
+    "name": "Apple耳机测试样本02",
+    "category": "耳机",
+    "brand": "Apple",
+    "price": 299,
+    "features": [
+      "音质",
+      "便携"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "audio003",
+    "name": "小米耳机测试样本03",
+    "category": "耳机",
+    "brand": "小米",
+    "price": 399,
+    "features": [
+      "降噪",
+      "旅行"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "audio004",
+    "name": "华为耳机测试样本04",
+    "category": "耳机",
+    "brand": "华为",
+    "price": 499,
+    "features": [
+      "音质",
+      "便携"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "audio005",
+    "name": "OPPO耳机测试样本05",
+    "category": "耳机",
+    "brand": "OPPO",
+    "price": 599,
+    "features": [
+      "降噪",
+      "旅行"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "audio006",
+    "name": "Anker耳机测试样本06",
+    "category": "耳机",
+    "brand": "Anker",
+    "price": 699,
+    "features": [
+      "音质",
+      "便携"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "audio007",
+    "name": "Sony耳机测试样本07",
+    "category": "耳机",
+    "brand": "Sony",
+    "price": 799,
+    "features": [
+      "降噪",
+      "旅行"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "audio008",
+    "name": "Apple耳机测试样本08",
+    "category": "耳机",
+    "brand": "Apple",
+    "price": 899,
+    "features": [
+      "音质",
+      "便携"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "audio009",
+    "name": "小米耳机测试样本09",
+    "category": "耳机",
+    "brand": "小米",
+    "price": 999,
+    "features": [
+      "降噪",
+      "旅行"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "audio010",
+    "name": "华为耳机测试样本10",
+    "category": "耳机",
+    "brand": "华为",
+    "price": 1099,
+    "features": [
+      "音质",
+      "便携"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "audio011",
+    "name": "OPPO耳机测试样本11",
+    "category": "耳机",
+    "brand": "OPPO",
+    "price": 1199,
+    "features": [
+      "降噪",
+      "旅行"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "audio012",
+    "name": "Anker耳机测试样本12",
+    "category": "耳机",
+    "brand": "Anker",
+    "price": 1299,
+    "features": [
+      "音质",
+      "便携"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "tablet001",
+    "name": "小米平板测试样本01",
+    "category": "平板",
+    "brand": "小米",
+    "price": 1499,
+    "features": [
+      "学习",
+      "便携"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "tablet002",
+    "name": "Apple平板测试样本02",
+    "category": "平板",
+    "brand": "Apple",
+    "price": 1999,
+    "features": [
+      "学习",
+      "便携"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "tablet003",
+    "name": "华为平板测试样本03",
+    "category": "平板",
+    "brand": "华为",
+    "price": 2499,
+    "features": [
+      "学习",
+      "便携"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "tablet004",
+    "name": "三星平板测试样本04",
+    "category": "平板",
+    "brand": "三星",
+    "price": 2999,
+    "features": [
+      "学习",
+      "便携"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "tablet005",
+    "name": "OPPO平板测试样本05",
+    "category": "平板",
+    "brand": "OPPO",
+    "price": 3499,
+    "features": [
+      "学习",
+      "便携"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "tablet006",
+    "name": "vivo平板测试样本06",
+    "category": "平板",
+    "brand": "vivo",
+    "price": 3999,
+    "features": [
+      "学习",
+      "便携"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "tablet007",
+    "name": "小米平板测试样本07",
+    "category": "平板",
+    "brand": "小米",
+    "price": 4499,
+    "features": [
+      "学习",
+      "便携"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "tablet008",
+    "name": "Apple平板测试样本08",
+    "category": "平板",
+    "brand": "Apple",
+    "price": 4999,
+    "features": [
+      "学习",
+      "便携"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "tablet009",
+    "name": "华为平板测试样本09",
+    "category": "平板",
+    "brand": "华为",
+    "price": 5499,
+    "features": [
+      "学习",
+      "便携"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "tablet010",
+    "name": "三星平板测试样本10",
+    "category": "平板",
+    "brand": "三星",
+    "price": 5999,
+    "features": [
+      "学习",
+      "便携"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "tablet011",
+    "name": "OPPO平板测试样本11",
+    "category": "平板",
+    "brand": "OPPO",
+    "price": 6499,
+    "features": [
+      "学习",
+      "便携"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "tablet012",
+    "name": "vivo平板测试样本12",
+    "category": "平板",
+    "brand": "vivo",
+    "price": 6999,
+    "features": [
+      "学习",
+      "便携"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "accessory001",
+    "name": "Anker配件测试样本01",
+    "category": "配件",
+    "brand": "Anker",
+    "price": 49,
+    "features": [
+      "便携",
+      "旅行"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "accessory002",
+    "name": "绿联配件测试样本02",
+    "category": "配件",
+    "brand": "绿联",
+    "price": 99,
+    "features": [
+      "便携",
+      "旅行"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "accessory003",
+    "name": "罗技配件测试样本03",
+    "category": "配件",
+    "brand": "罗技",
+    "price": 149,
+    "features": [
+      "便携",
+      "旅行"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "accessory004",
+    "name": "Apple配件测试样本04",
+    "category": "配件",
+    "brand": "Apple",
+    "price": 199,
+    "features": [
+      "便携",
+      "旅行"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "accessory005",
+    "name": "小米配件测试样本05",
+    "category": "配件",
+    "brand": "小米",
+    "price": 249,
+    "features": [
+      "便携",
+      "旅行"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "accessory006",
+    "name": "华为配件测试样本06",
+    "category": "配件",
+    "brand": "华为",
+    "price": 299,
+    "features": [
+      "便携",
+      "旅行"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "accessory007",
+    "name": "Anker配件测试样本07",
+    "category": "配件",
+    "brand": "Anker",
+    "price": 349,
+    "features": [
+      "便携",
+      "旅行"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "accessory008",
+    "name": "绿联配件测试样本08",
+    "category": "配件",
+    "brand": "绿联",
+    "price": 399,
+    "features": [
+      "便携",
+      "旅行"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "accessory009",
+    "name": "罗技配件测试样本09",
+    "category": "配件",
+    "brand": "罗技",
+    "price": 449,
+    "features": [
+      "便携",
+      "旅行"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "accessory010",
+    "name": "Apple配件测试样本10",
+    "category": "配件",
+    "brand": "Apple",
+    "price": 499,
+    "features": [
+      "便携",
+      "旅行"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "accessory011",
+    "name": "小米配件测试样本11",
+    "category": "配件",
+    "brand": "小米",
+    "price": 549,
+    "features": [
+      "便携",
+      "旅行"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  },
+  {
+    "id": "accessory012",
+    "name": "华为配件测试样本12",
+    "category": "配件",
+    "brand": "华为",
+    "price": 599,
+    "features": [
+      "便携",
+      "旅行"
+    ],
+    "description": "仅用于隔离Catalog测试的模拟商品；名称、价格和特性不是官方资料，不代表实际商品报价或销售库存。"
+  }
+]

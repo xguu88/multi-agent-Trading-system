@@ -1,0 +1,9 @@
+{
+  "camera": {"intent_term":"拍照","parser_term":"拍照","aliases":["拍照","摄影","影像","camera"],"variants":{}},
+  "battery": {"intent_term":"续航","parser_term":"续航","aliases":["续航","电池","battery"],"variants":{}},
+  "lightweight": {"intent_term":"轻薄","parser_term":"轻薄","aliases":["轻薄","便携","lightweight"],"variants":{}},
+  "student": {"intent_term":"学生","parser_term":"学生党","aliases":["学生党","学生","上课做作业","student"],"variants":{"学习":["学习","看网课"]}},
+  "office": {"intent_term":"办公","parser_term":"办公","aliases":["办公","office"],"variants":{}},
+  "gaming": {"intent_term":"游戏","parser_term":"游戏性能","aliases":["打游戏","玩游戏","游戏性能","gaming"],"variants":{}},
+  "travel": {"intent_term":"旅行","parser_term":"旅行","aliases":["旅行","旅游","出游","travel"],"variants":{}}
+}

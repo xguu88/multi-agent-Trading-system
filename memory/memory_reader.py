@@ -1,0 +1,9 @@
+"""Read port only. Identity must be supplied by a trusted caller, not user JSON."""
+from typing import Protocol
+from .models import ConversationContext, MemoryRecord, TaskContext
+
+
+class MemoryReader(Protocol):
+    async def get_user_profile(self, user_id: str) -> tuple[MemoryRecord, ...] | None: ...
+    async def get_session_context(self, user_id: str, session_id: str) -> ConversationContext | None: ...
+    async def get_task_context(self, user_id: str, task_id: str) -> TaskContext | None: ...
